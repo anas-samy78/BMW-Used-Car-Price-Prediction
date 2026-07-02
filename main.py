@@ -99,7 +99,6 @@ with col_title:
     st.markdown("""
     <div class="title-container" style="margin-top:0;">
         <h1>BMW Used Car Price Prediction</h1>
-        <p>تطبيق ذكي للتنبؤ بأسعار سيارات BMW المستعملة باستخدام نماذج تعلم آلي عالية الدقة</p>
     </div>
     """, unsafe_allow_html=True)
 
